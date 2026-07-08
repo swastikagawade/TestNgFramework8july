@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-07T16:51:42 IST" name="Default suite" finished-at="2026-07-07T16:51:59 IST" duration-ms="17418">
+    <groups>
+    </groups>
+    <test started-at="2026-07-07T16:51:42 IST" name="Default test" finished-at="2026-07-07T16:51:59 IST" duration-ms="17418">
+      <class name="com.qc.testing.tests.LoginClass">
+        <test-method is-config="true" signature="dosetup()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:38 IST" name="dosetup" finished-at="2026-07-07T16:51:42 IST" duration-ms="3900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dosetup -->
+        <test-method is-config="true" signature="locateElement()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:42 IST" name="locateElement" finished-at="2026-07-07T16:51:42 IST" duration-ms="214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locateElement -->
+        <test-method signature="dologin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:42 IST" name="dologin" data-provider="logindata" finished-at="2026-07-07T16:51:43 IST" duration-ms="351" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Both are empty]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dologin -->
+        <test-method is-config="true" signature="doAssert()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:43 IST" name="doAssert" finished-at="2026-07-07T16:51:45 IST" duration-ms="2015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doAssert -->
+        <test-method is-config="true" signature="locateElement()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:45 IST" name="locateElement" finished-at="2026-07-07T16:51:45 IST" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locateElement -->
+        <test-method signature="dologin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:45 IST" name="dologin" data-provider="logindata" finished-at="2026-07-07T16:51:45 IST" duration-ms="192" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Email is empty]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dologin -->
+        <test-method is-config="true" signature="doAssert()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:45 IST" name="doAssert" finished-at="2026-07-07T16:51:47 IST" duration-ms="2009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doAssert -->
+        <test-method is-config="true" signature="locateElement()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:47 IST" name="locateElement" finished-at="2026-07-07T16:51:47 IST" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locateElement -->
+        <test-method signature="dologin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:47 IST" name="dologin" data-provider="logindata" finished-at="2026-07-07T16:51:48 IST" duration-ms="231" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Password is empty]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[queuecodes@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dologin -->
+        <test-method is-config="true" signature="doAssert()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:48 IST" name="doAssert" finished-at="2026-07-07T16:51:50 IST" duration-ms="2009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doAssert -->
+        <test-method is-config="true" signature="locateElement()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:50 IST" name="locateElement" finished-at="2026-07-07T16:51:50 IST" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locateElement -->
+        <test-method signature="dologin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:50 IST" name="dologin" data-provider="logindata" finished-at="2026-07-07T16:51:50 IST" duration-ms="260" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Both are invalid]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[queuecodes]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dologin -->
+        <test-method is-config="true" signature="doAssert()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:50 IST" name="doAssert" finished-at="2026-07-07T16:51:52 IST" duration-ms="2010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doAssert -->
+        <test-method is-config="true" signature="locateElement()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:52 IST" name="locateElement" finished-at="2026-07-07T16:51:52 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locateElement -->
+        <test-method signature="dologin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:52 IST" name="dologin" data-provider="logindata" finished-at="2026-07-07T16:51:52 IST" duration-ms="177" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Password is invalid]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[queuecodes@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dologin -->
+        <test-method is-config="true" signature="doAssert()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:52 IST" name="doAssert" finished-at="2026-07-07T16:51:54 IST" duration-ms="2015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doAssert -->
+        <test-method is-config="true" signature="locateElement()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:54 IST" name="locateElement" finished-at="2026-07-07T16:51:55 IST" duration-ms="194" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locateElement -->
+        <test-method signature="dologin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:55 IST" name="dologin" data-provider="logindata" finished-at="2026-07-07T16:51:55 IST" duration-ms="165" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Email is invalid]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[queuecodes@gmail]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dologin -->
+        <test-method is-config="true" signature="doAssert()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:55 IST" name="doAssert" finished-at="2026-07-07T16:51:57 IST" duration-ms="2010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doAssert -->
+        <test-method is-config="true" signature="locateElement()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:57 IST" name="locateElement" finished-at="2026-07-07T16:51:57 IST" duration-ms="150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locateElement -->
+        <test-method signature="dologin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:57 IST" name="dologin" data-provider="logindata" finished-at="2026-07-07T16:51:57 IST" duration-ms="162" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Both are valid]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[queuecodes@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dologin -->
+        <test-method is-config="true" signature="doAssert()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:57 IST" name="doAssert" finished-at="2026-07-07T16:51:59 IST" duration-ms="2007" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- doAssert -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qc.testing.tests.LoginClass@5876a9af]" started-at="2026-07-07T16:51:59 IST" name="tearDown" finished-at="2026-07-07T16:51:59 IST" duration-ms="101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qc.testing.tests.LoginClass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
